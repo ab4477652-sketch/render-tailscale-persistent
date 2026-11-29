@@ -12,7 +12,7 @@ type = s3
 provider = Other
 access_key_id = ${S3_ACCESS_KEY}
 secret_access_key = ${S3_SECRET_KEY}
-endpoint = https://s3.filebase.com
+endpoint = https://s3.filebase.io
 EOF
 
 # Bind Render's required web port immediately so the service is detected.
